@@ -4,7 +4,7 @@ mkdir -p build
 
 set -e
 
-TOOLCHAIN_VER="6.0.0-r08"
+TOOLCHAIN_VER="6.1.0-r09"
 
 if [[ ! -d $HOME/.anki/vicos-sdk/dist/$TOOLCHAIN_VER ]]; then
   echo "Getting toolchain version $TOOLCHAIN_VER..."
